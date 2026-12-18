@@ -14,5 +14,14 @@
 | `pwned.png` | Skärmpdump från partner som bekräftar att alla 10 lösenord knäcktes |
 | `README.md` | Dokumentationen med lösenordspolicy och instruktioner |
 
+---
 
+## Peer Review
 
+**Reviewer:** [Albin Lager](https://github.com/AlbinLager1)
+**Date:** 2026-12-18
+**Status:** Completed
+
+### Results
+
+![alt text](pwned.png)
